@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pool Decking and Pool Surrounds in Pittsburgh | Stockman Lawnscape</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green-dark: #2d5016;
+            --green-mid: #3a6b1e;
+            --green-light: #4a8c2a;
+            --green-accent: #5ba832;
+            --gold: #c8a84e;
+            --gold-light: #d4b965;
+            --charcoal: #2a2a2a;
+            --dark-gray: #3d3d3d;
+            --medium-gray: #666;
+            --light-gray: #f5f5f3;
+            --white: #ffffff;
+            --warm-white: #faf9f6;
+            --pool-blue: #3a7ca5;
+            --pool-blue-dark: #2c6080;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--charcoal);
+            line-height: 1.7;
+            background: var(--white);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.2;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* ===== TOP BAR ===== */
+        .top-bar {
+            background: var(--green-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+        .top-bar a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* ===== NAV ===== */
+        .nav {
+            background: var(--white);
+            border-bottom: 3px solid var(--green-accent);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 22px;
+            color: var(--green-dark);
+        }
+        .nav-logo span { color: var(--green-accent); }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--charcoal);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--green-accent); }
+        .nav-phone {
+            background: var(--green-accent);
+            color: var(--white) !important;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 14px !important;
+        }
+        .nav-phone:hover { background: var(--green-dark) !important; }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, rgba(44,96,128,0.88) 0%, rgba(42,42,42,0.78) 100%),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23456" width="1200" height="600"/><text x="600" y="300" text-anchor="middle" fill="%23789" font-size="24">Hero Image: Pool Surround Project</text></svg>');
+            background-size: cover;
+            background-position: center;
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            gap: 50px;
+            align-items: center;
+            padding: 60px 0;
+        }
+        .hero-content { color: var(--white); }
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+        .hero h1 span { color: var(--gold); }
+        .hero-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: var(--gold-light);
+        }
+        .hero p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            opacity: 0.95;
+        }
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--charcoal);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 4px;
+            border: 2px solid var(--white);
+            transition: all 0.3s;
+        }
+        .btn-secondary:hover { background: rgba(255,255,255,0.1); }
+
+        /* ===== HERO FORM ===== */
+        .hero-form {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 35px 30px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+        }
+        .hero-form h3 {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--green-dark);
+            text-align: center;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .form-group { margin-bottom: 16px; }
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 5px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #d0d0d0;
+            border-radius: 4px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14px;
+            color: var(--charcoal);
+            transition: border-color 0.2s;
+            background: #fafafa;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--green-accent);
+            background: var(--white);
+        }
+        .form-group textarea { height: 80px; resize: vertical; }
+        .form-submit {
+            width: 100%;
+            padding: 14px;
+            background: var(--green-accent);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 5px;
+        }
+        .form-submit:hover { background: var(--green-dark); }
+        .form-note {
+            text-align: center;
+            font-size: 12px;
+            color: var(--medium-gray);
+            margin-top: 10px;
+        }
+
+        /* ===== WARRANTY BAR ===== */
+        .warranty-bar {
+            background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-gray) 100%);
+            overflow: hidden;
+        }
+        .warranty-inner {
+            display: flex;
+            align-items: stretch;
+            min-height: 120px;
+        }
+        .warranty-badge {
+            background: var(--gold);
+            color: var(--charcoal);
+            padding: 30px 50px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-shrink: 0;
+            position: relative;
+            animation: badgePulse 3s ease-in-out infinite;
+        }
+        @keyframes badgePulse {
+            0%, 100% { box-shadow: inset 0 0 0 0 rgba(255,255,255,0); }
+            50% { box-shadow: inset 0 0 30px rgba(255,255,255,0.15); }
+        }
+        .warranty-badge::after {
+            content: '';
+            position: absolute;
+            right: -30px;
+            top: 0;
+            bottom: 0;
+            width: 60px;
+            background: var(--gold);
+            transform: skewX(-15deg);
+        }
+        .warranty-icon {
+            width: 60px;
+            height: 60px;
+            border: 3px solid var(--charcoal);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 800;
+            font-family: 'Montserrat', sans-serif;
+            flex-shrink: 0;
+            animation: iconScale 4s ease-in-out infinite;
+        }
+        @keyframes iconScale {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .warranty-badge-text { font-family: 'Montserrat', sans-serif; }
+        .warranty-badge-text .years {
+            font-size: 32px;
+            font-weight: 900;
+            display: block;
+            line-height: 1;
+        }
+        .warranty-badge-text .label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .warranty-details {
+            padding: 25px 50px 25px 60px;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+        .warranty-details h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: var(--gold-light);
+        }
+        .warranty-details p {
+            font-size: 14px;
+            opacity: 0.9;
+            line-height: 1.6;
+            font-style: italic;
+        }
+        .warranty-features {
+            display: flex;
+            gap: 30px;
+            margin-top: 12px;
+        }
+        .warranty-feature {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--gold-light);
+            opacity: 0;
+            animation: featureFadeIn 0.6s ease-out forwards;
+        }
+        .warranty-feature:nth-child(1) { animation-delay: 0.3s; }
+        .warranty-feature:nth-child(2) { animation-delay: 0.6s; }
+        .warranty-feature:nth-child(3) { animation-delay: 0.9s; }
+        @keyframes featureFadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .check-icon {
+            width: 20px;
+            height: 20px;
+            background: var(--green-accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 11px;
+            flex-shrink: 0;
+        }
+
+        /* ===== SECTIONS ===== */
+        section { padding: 70px 0; }
+        section:nth-child(even) { background: var(--light-gray); }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-header h2 {
+            font-size: 34px;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--green-dark);
+            margin-bottom: 10px;
+        }
+        .section-header .accent-line {
+            width: 60px;
+            height: 4px;
+            background: var(--gold);
+            margin: 15px auto;
+        }
+        .section-header p {
+            font-size: 16px;
+            color: var(--medium-gray);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* ===== TWO COL ===== */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .intro-image-placeholder {
+            background: #ddd;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .quote-block {
+            background: var(--warm-white);
+            border-left: 4px solid var(--gold);
+            padding: 25px 30px;
+            margin: 25px 0;
+            position: relative;
+        }
+        .quote-block::before {
+            content: '\201C';
+            font-size: 60px;
+            color: var(--gold);
+            position: absolute;
+            top: -10px;
+            left: 15px;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        .quote-block p {
+            font-style: italic;
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--dark-gray);
+            padding-left: 10px;
+        }
+        .quote-block .attribution {
+            font-style: normal;
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--green-dark);
+            margin-top: 10px;
+            padding-left: 10px;
+        }
+
+        /* ===== SERVICES/FEATURES GRID ===== */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .feature-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+        }
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--pool-blue);
+            border-radius: 50%;
+            margin: 0 auto 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+        }
+        .feature-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--green-dark);
+            margin-bottom: 10px;
+        }
+        .feature-card p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== PROCESS ===== */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            position: relative;
+        }
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 12.5%;
+            right: 12.5%;
+            height: 3px;
+            background: var(--gold);
+            z-index: 0;
+        }
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: var(--green-dark);
+            color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 auto 20px;
+            border: 4px solid var(--gold);
+        }
+        .process-step h3 {
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--green-dark);
+            margin-bottom: 10px;
+        }
+        .process-step p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== SAFETY SECTION ===== */
+        .safety-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+        .safety-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 30px;
+            border-left: 4px solid var(--pool-blue);
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .safety-card h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--pool-blue-dark);
+            margin-bottom: 10px;
+        }
+        .safety-card p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== CREDENTIALS BAR ===== */
+        .credentials {
+            background: var(--charcoal);
+            padding: 40px 0;
+        }
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .credential { color: var(--white); }
+        .credential .number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--gold);
+            display: block;
+        }
+        .credential .label {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            opacity: 0.8;
+        }
+
+        /* ===== MAINTENANCE ===== */
+        .maintenance-items {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .maintenance-item {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .maintenance-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--pool-blue);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+        }
+        .maintenance-item h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--green-dark);
+            margin-bottom: 8px;
+        }
+        .maintenance-item p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== FAQ ===== */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            border-bottom: 1px solid #e0e0e0;
+            padding: 25px 0;
+        }
+        .faq-item h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--green-dark);
+            margin-bottom: 12px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-item h3::after {
+            content: '+';
+            font-size: 24px;
+            color: var(--gold);
+            font-weight: 300;
+        }
+        .faq-item p {
+            font-size: 15px;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* ===== CTA ===== */
+        .cta-section {
+            background: linear-gradient(135deg, var(--pool-blue-dark) 0%, var(--green-dark) 50%, var(--green-mid) 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+        .cta-section h2 {
+            color: var(--white);
+            font-size: 36px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+        .cta-section p {
+            color: rgba(255,255,255,0.9);
+            font-size: 17px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+        .cta-section .btn-primary {
+            font-size: 16px;
+            padding: 18px 50px;
+        }
+        .cta-phone {
+            color: var(--gold-light);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            margin-top: 20px;
+            display: block;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--charcoal);
+            color: rgba(255,255,255,0.7);
+            padding: 50px 0 30px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        .footer h4 {
+            color: var(--white);
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+        }
+        .footer p { font-size: 14px; line-height: 1.8; }
+        .footer ul { list-style: none; }
+        .footer li { margin: 6px 0; }
+        .footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        .footer a:hover { color: var(--gold); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        /* ===== DESIGN NOTES ===== */
+        .design-note {
+            background: #fff3cd;
+            border: 2px dashed #ffc107;
+            padding: 12px 18px;
+            margin: 10px 0;
+            font-size: 13px;
+            color: #856404;
+            border-radius: 4px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    Get custom patios, retaining walls, and outdoor living spaces from Team Stockman &mdash; <a href="#">Book Today</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+    <div class="container">
+        <div class="nav-logo">STOCKMAN <span>LAWNSCAPE</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Hardscaping</a></li>
+            <li><a href="#">Landscaping</a></li>
+            <li><a href="#">Maintenance</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="tel:4128229510" class="nav-phone">412-822-9510</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO WITH FORM -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-sub">Pittsburgh's Trusted Pool Deck Contractor</div>
+                <h1>Pool Decking <span>&amp;</span> Pool Surrounds in Pittsburgh</h1>
+                <p>Your pool area should be more than just a place to swim &mdash; it should be a space where your family makes memories, entertains friends, and enjoys the outdoors all summer long. With nearly 30 years of experience and a 5-year transferable craftsmanship warranty on every project, Stockman Lawnscape designs and installs custom pool decks, paver surrounds, and coping built for safety, durability, and style.</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn-primary">Request Quote</a>
+                    <a href="tel:4127937100" class="btn-secondary">412-793-7100</a>
+                </div>
+            </div>
+            <div class="hero-form">
+                <h3>Contact Stockman Lawnscape Today</h3>
+                <div class="form-group">
+                    <label>First Name *</label>
+                    <input type="text" placeholder="First Name">
+                </div>
+                <div class="form-group">
+                    <label>Last Name *</label>
+                    <input type="text" placeholder="Last Name">
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" placeholder="email@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="(412) 000-0000">
+                </div>
+                <div class="form-group">
+                    <label>How Can We Help? *</label>
+                    <textarea placeholder="Tell us about your pool surround project..."></textarea>
+                </div>
+                <button class="form-submit">Submit</button>
+                <p class="form-note">We'll respond within 15 minutes during business hours.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="design-note container" style="margin-top:10px;">
+    IMPLEMENTATION NOTE: The form in production will be the HubSpot embedded form (portalId: 47342315, formId: 3c07ccc1-d9c7-4acf-8498-faa25bb60f4c) matching the other service pages.
+</div>
+
+<!-- WARRANTY BAR -->
+<div class="warranty-bar">
+    <div class="warranty-inner">
+        <div class="warranty-badge">
+            <div class="warranty-icon">5</div>
+            <div class="warranty-badge-text">
+                <span class="years">5-Year</span>
+                <span class="label">Craftsmanship Warranty</span>
+            </div>
+        </div>
+        <div class="warranty-details">
+            <div>
+                <h3>Every Project. Guaranteed. Transferable.</h3>
+                <p>&ldquo;We want Pittsburgh homeowners to trust that their pool surround project is built to last. That's why we offer a 5-year craftsmanship warranty on every project &mdash; and it's fully transferable, so if you sell your home, that warranty rolls over to the next homeowner.&rdquo;</p>
+                <div class="warranty-features">
+                    <div class="warranty-feature">
+                        <span class="check-icon">&#10003;</span>
+                        5-Year Craftsmanship Guarantee
+                    </div>
+                    <div class="warranty-feature">
+                        <span class="check-icon">&#10003;</span>
+                        Fully Transferable
+                    </div>
+                    <div class="warranty-feature">
+                        <span class="check-icon">&#10003;</span>
+                        Financing Available
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- INTRO SECTION -->
+<section>
+    <div class="container">
+        <div class="two-col">
+            <div>
+                <h2 style="font-size:28px; color:var(--green-dark); margin-bottom:20px;">Custom Pool Deck and Pool Surround Installation in Pittsburgh</h2>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">A professionally designed pool surround transforms the area around your pool into a functional outdoor living space &mdash; complete with room to lounge, dine, and entertain. When you're looking at a pool area, you want a place for people to sit and watch the kids swim, an area for sunbathing, and enough space for people to get in and out of the pool without stepping over each other. Our team designs every pool deck with these real-world needs in mind.</p>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">Whether that's coming out of your house and having an area that feels natural, where you can keep a sliding glass door open so you can hear what's going on and see what's going on &mdash; all of those things play into the design. We work closely with each homeowner to make sure the finished product is something you love.</p>
+                <div class="quote-block">
+                    <p>A lot of people getting swimming pools have young families, and you want to make sure that you're giving the adults somewhere nice to sit and relax, but still be able to pay attention to what's going on in the pool.</p>
+                    <div class="attribution">&mdash; Nathan Stockman, President</div>
+                </div>
+            </div>
+            <div class="intro-image-placeholder" style="height:450px;">
+                [Project Photo:<br>Completed pool surround<br>with paver field, coping,<br>and seating area]
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CREDENTIALS BAR -->
+<div class="credentials">
+    <div class="container">
+        <div class="credentials-grid">
+            <div class="credential">
+                <span class="number">30+</span>
+                <span class="label">Years in Business</span>
+            </div>
+            <div class="credential">
+                <span class="number">850+</span>
+                <span class="label">Yearly Installations</span>
+            </div>
+            <div class="credential">
+                <span class="number">4.5</span>
+                <span class="label">Star Google Rating</span>
+            </div>
+            <div class="credential">
+                <span class="number">5</span>
+                <span class="label">Year Warranty</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MATERIAL OPTIONS -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Material Options for Your Pittsburgh Pool Deck</h2>
+            <div class="accent-line"></div>
+            <p>There are a ton of different material options for pool surrounds. Our team helps you select materials based on your home's style, budget, and the performance demands of a pool environment.</p>
+        </div>
+        <div class="two-col" style="margin-bottom:40px;">
+            <div>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">Safety is a key factor in material selection for pool decks. You're going to want something that has a bit more grip to it &mdash; something that won't get slippery when wet. There are tons of different options for slip-resistant pavers made specifically for pool surround and around-the-pool areas, and our team steers you toward materials that are safe, comfortable underfoot, and designed to handle constant water exposure.</p>
+                <p style="font-size:15px; color:var(--dark-gray);">We bring different material options to your home as samples so you can see them and feel them in the setting where they'll be installed. This hands-on approach ensures you're confident in your material choice before the project begins.</p>
+            </div>
+            <div>
+                <div style="background:var(--warm-white); border-radius:8px; padding:30px;">
+                    <h4 style="font-size:16px; color:var(--green-dark); margin-bottom:12px;">Pool Coping</h4>
+                    <p style="font-size:14px; color:var(--medium-gray);">The coping is the part that's basically the overhang into the pool &mdash; when you're getting out, you're pushing yourself up on it. People are standing on it to jump off, or pulling themselves up to get out. Proper coping installation is critical for both safety and protecting the structural integrity of your pool.</p>
+                    <p style="font-size:12px; color:var(--medium-gray); margin-top:12px;">Material Partners: Lampus &bull; Unilock &bull; Techo Bloc &bull; EP Henry &bull; Cambridge</p>
+                </div>
+            </div>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">&#9635;</div>
+                <h3>Paver Pool Decks</h3>
+                <p>A wide range of colors, textures, and patterns available in slip-resistant options designed specifically for pool environments.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9672;</div>
+                <h3>Natural Stone</h3>
+                <p>Elegant natural stone options that blend with wooded or naturalistic property settings for a timeless, organic look.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">&#9638;</div>
+                <h3>Concrete</h3>
+                <p>Durable concrete pool surrounds with protective sealant options, ideal for larger pool areas and modern home styles.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SAFETY & DRAINAGE -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Safety and Drainage for Pool Decks in Pittsburgh</h2>
+            <div class="accent-line"></div>
+            <p>Drainage around a pool area requires more planning than a standard patio, because the surface is exposed to significantly more water on a daily basis.</p>
+        </div>
+        <div class="safety-grid">
+            <div class="safety-card">
+                <h4>Channel Drains Near the Pool</h4>
+                <p>Channel drains are important around a swimming pool. They sit in the pavers between the coping and the paver field &mdash; very elegant, with different options for colors and materials. Any over-splash runs right into that drain instead of sitting on the surface.</p>
+            </div>
+            <div class="safety-card">
+                <h4>Proper Slope Away from Pool</h4>
+                <p>The paver field needs to slope away from the swimming pool &mdash; we never want anything sloping toward it. During rains, you don't want rainwater running into your pool. It's a very slight pitch, just enough for gravity to pull water to the right place.</p>
+            </div>
+            <div class="safety-card">
+                <h4>Perimeter Drainage</h4>
+                <p>We make sure there's a drain at the perimeter of the paver field as well, so water that slopes away from the pool has somewhere to go. This dual-drain approach handles both pool splash and stormwater runoff.</p>
+            </div>
+            <div class="safety-card">
+                <h4>Code Compliance &amp; Fencing</h4>
+                <p>The biggest thing with code is you have to have the pool fenced in &mdash; it can't be an open pool with access for anyone to wander into. We install fencing and handle all permitting and township coordination.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DESIGN -->
+<section>
+    <div class="container">
+        <div class="two-col">
+            <div class="intro-image-placeholder" style="height:400px;">
+                [Photo: Pool surround<br>designed to complement<br>home architecture]
+            </div>
+            <div>
+                <h2 style="font-size:28px; color:var(--green-dark); margin-bottom:20px;">Designing a Pool Surround That Complements Your Home</h2>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">A great pool deck design should feel like a seamless extension of your home and landscape, not a separate area. It has to be something that blends &mdash; and that goes back to a combination of the materials you're using and the usable space around the swimming pool.</p>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">Our design process considers how your family will actually use the space &mdash; with clear sightlines for supervising the pool, comfortable gathering areas, and enough open space for safe movement. We never finalize a design without your input, because we're not forcing anyone into something they're going to have to look at every day.</p>
+                <div class="quote-block">
+                    <p>We work with the homeowners to make sure that it's something they like and feel comfortable with. We want to make sure that you love your space.</p>
+                    <div class="attribution">&mdash; Nathan Stockman, President</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Pool Design &amp; Installation Process</h2>
+            <div class="accent-line"></div>
+            <p>Our pool surround process follows the same proven approach we use on all of our hardscaping projects, with additional design consultations to get every detail right.</p>
+        </div>
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3>Consultation &amp; Design</h3>
+                <p>Your dedicated project manager meets with you to listen to your needs and provide professional recommendations. For pool surrounds, it might take a couple extra meetings to really hone in on what you like. We can create 3D design renderings featuring your actual home.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3>Pre-Project Walkthrough</h3>
+                <p>Before installation, your project manager, salesperson, and operations manager walk through the plan with you on-site. Everyone confirms color, style, materials, and the full installation plan.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3>Expert Installation</h3>
+                <p>It's all about communication throughout &mdash; making sure you understand what we're doing and why. You'll be part of a group text with your project manager for real-time updates. Our crews follow all ICPI and NCMA specifications.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3>Final Walkthrough</h3>
+                <p>The same team meets on-site to make sure you're satisfied with the end result. You receive warranty documentation, care instructions, and a follow-up six months later to make sure everything is still looking the way it should.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY PROFESSIONAL INSTALLATION -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Professional Pool Deck Installation Matters</h2>
+            <div class="accent-line"></div>
+            <p>A pool surround that's installed improperly doesn't just look bad &mdash; it creates real safety hazards for your family and guests.</p>
+        </div>
+        <div class="safety-grid">
+            <div class="safety-card" style="border-left-color: #c0392b;">
+                <h4 style="color: #c0392b;">Uneven Pavers = Trip Hazards</h4>
+                <p>When pavers sink or shift because the base wasn't compacted properly, it creates trip hazards around the pool &mdash; and when you're not wearing shoes, it's easy to catch a toe, trip, and fall.</p>
+            </div>
+            <div class="safety-card" style="border-left-color: #c0392b;">
+                <h4 style="color: #c0392b;">Failed Coping</h4>
+                <p>The coping is where people stand to jump in or pull themselves out. If it's not properly installed, a piece can fail and fall off onto someone, or give way when they're jumping &mdash; causing serious injury.</p>
+            </div>
+            <div class="safety-card" style="border-left-color: #c0392b;">
+                <h4 style="color: #c0392b;">Water Infiltration</h4>
+                <p>Improperly installed coping opens up the backside of the pool where water can get in along the base &mdash; whether it's fiberglass or another material, that water compromises the pool's structural integrity over time.</p>
+            </div>
+            <div class="safety-card" style="border-left-color: #c0392b;">
+                <h4 style="color: #c0392b;">Drainage Failure</h4>
+                <p>Without proper slope and drainage systems, water sits on the surface and works its way into the base. Over time, that standing water undermines everything underneath and leads to costly repairs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MAINTENANCE -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Maintaining Your Pool Deck</h2>
+            <div class="accent-line"></div>
+            <p>Around a swimming pool, maintenance is the same as a normal paver patio &mdash; but the frequency increases because the surface is getting more water consistently.</p>
+        </div>
+        <div class="maintenance-items">
+            <div class="maintenance-item">
+                <div class="maintenance-icon">&#9737;</div>
+                <h4>Sealing</h4>
+                <p>Seal the surface to protect it from water. Because pool decks get more water exposure than a standard patio, plan to seal every year or two rather than every three to five years.</p>
+            </div>
+            <div class="maintenance-item">
+                <div class="maintenance-icon">&#9881;</div>
+                <h4>Joint Inspection</h4>
+                <p>Check your joints for any poly sand that's getting exposed or starting to fall out. Staying on top of this prevents water from going down through the cracks and compromising the base.</p>
+            </div>
+            <div class="maintenance-item">
+                <div class="maintenance-icon">&#9898;</div>
+                <h4>Coping Check</h4>
+                <p>Regularly inspect coping pieces to ensure they remain securely in place and haven't shifted from regular use around the pool.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Stockman Lawnscape</h2>
+            <div class="accent-line"></div>
+            <p>Since 1995, Pittsburgh's trusted hardscape and outdoor living contractor. Family-owned, committed to communication, and built on standing behind every project we complete.</p>
+        </div>
+        <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:20px;">
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9733;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">ICPI &amp; NCMA Certified</h4>
+            </div>
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9734;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">NDS Drainage Certified</h4>
+            </div>
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9830;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">3D Design Renderings</h4>
+            </div>
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9825;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">Family-Owned Since 1995</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>FAQs About Pool Decking in Pittsburgh</h2>
+            <div class="accent-line"></div>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <h3>What Materials Work Best for Pool Decks?</h3>
+                <p>There are tons of different options for slip-resistant pavers made specifically for pool surround and around-the-pool areas. Our team recommends materials based on your home's style, safety requirements, and Pittsburgh's climate. We bring samples to your home so you can see and feel the options before making a decision.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How Is Drainage Around a Pool Different from a Standard Patio?</h3>
+                <p>The paver field needs to slope away from the swimming pool &mdash; we never want anything sloping toward it, because during rains you don't want rainwater running into the pool. Channel drains are important near the pool edge, and we also install a drain at the perimeter of the paver field. This dual-drain approach handles both pool splash and stormwater runoff.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do I Need a Fence Around My Pool?</h3>
+                <p>The biggest thing with code is you have to have the pool fenced in &mdash; it can't be an open pool with access for anyone to wander into. We install fencing around pool areas as part of our projects to ensure full code compliance with your local township.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How Often Should I Maintain My Pool Deck?</h3>
+                <p>Because pool decks get more water exposure than a standard patio, sealing and joint checks should happen every year or two rather than every three to five years. Staying on top of the poly sand in your paver joints and sealing the surface prevents water from working its way into the base. Stockman Lawnscape offers ongoing maintenance services.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Contact Stockman Lawnscape Today!</h2>
+        <p>Ready to transform the area around your pool? Whether you're building a new pool surround or upgrading an existing one, reach out to schedule your free consultation.</p>
+        <a href="#" class="btn-primary">Get Your Free Quote</a>
+        <span class="cta-phone">412-822-9510</span>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>Stockman Lawnscape</h4>
+                <p>4540 New Texas Rd<br>Pittsburgh, PA 15239<br><br>Phone: 412-822-9510<br>Hours: Mon-Fri 7:30am - 5:00pm</p>
+            </div>
+            <div>
+                <h4>Hardscaping</h4>
+                <ul>
+                    <li><a href="#">Design &amp; Build</a></li>
+                    <li><a href="#">Retaining Walls</a></li>
+                    <li><a href="#">Paver Patios</a></li>
+                    <li><a href="#">Outdoor Living</a></li>
+                    <li><a href="#">Concrete</a></li>
+                    <li><a href="#">Pool Surrounds</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Landscaping</h4>
+                <ul>
+                    <li><a href="#">New Lawn Installation</a></li>
+                    <li><a href="#">Plant Installation</a></li>
+                    <li><a href="#">Mulch Installation</a></li>
+                    <li><a href="#">Artificial Turf</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Service Areas</h4>
+                <ul>
+                    <li><a href="#">Fox Chapel</a></li>
+                    <li><a href="#">Cranberry</a></li>
+                    <li><a href="#">Mt. Lebanon</a></li>
+                    <li><a href="#">Wexford</a></li>
+                    <li><a href="#">Murrysville</a></li>
+                    <li><a href="#">Upper St. Clair</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Stockman Lawnscape Inc. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
